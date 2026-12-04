@@ -50,6 +50,6 @@ Master’s student in Data Science, focusing on marketing analytics. I like turn
 
 **Data:** US Bureau of Transportation Statistics, Reporting Carrier On-Time Performance (public).
 
-**Repository:** [https://github.com/Macau-litianhao/CISC7204-MC663312-2026GitHub/tree/bc4a57a9312cd03d47f69cf5a906baff62f8fd14/cisc7204-SemesterProject-2026-MC663312]
+**Repository:** [Team project repository on GitHub](https://github.com/Macau-litianhao/CISC7204-MC663312-2026GitHub/tree/main/cisc7204-SemesterProject-2026-MC663312)
 
 **Status:** Completed (course submission). 
