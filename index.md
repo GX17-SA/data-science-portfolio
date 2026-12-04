@@ -30,6 +30,6 @@ Profit margin by discount band
 
 **What the chart shows.** Profit margin falls steadily as discounts grow. Furniture turns unprofitable above 20% discount and Technology above 30%; Office Supplies has no order lines between 20% and 50%, and its losses start above 50%. Units sold per order line do not rise with the discount. Order lines above 20% are 14% of all lines but lose $135K, while the rest earn $422K. **Limitation:** this is observational sample data, so it shows association, not cause, and part of the margin drop at deep discounts is arithmetic.
 
-- Project repository: [data-science-project](https://github.com/TODO-your-username/data-science-project)
+- Project repository: https://github.com/GX17-SA/data-science-project
 - Tools: Python, pandas, SciPy, Plotly, Dash
 - **Status:** Completed
