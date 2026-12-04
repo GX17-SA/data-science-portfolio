@@ -1,4 +1,3 @@
-# index
 
 # Savidi Avram
 
@@ -24,14 +23,10 @@ Master’s student in Data Science, focusing on marketing analytics. I like turn
 
 **Research question.** Does the discount percentage significantly affect the total sales volume and profit margins of different product categories in an online store located in the United States?
 
-Profit margin by discount band
-
 ![Profit margin by discount band](images/02_bar_profit_margin_by_band.png)
-
-Profit margin by discount band
 
 **What the chart shows.** Profit margin falls steadily as discounts grow. Furniture turns unprofitable above 20% discount and Technology above 30%; Office Supplies has no order lines between 20% and 50%, and its losses start above 50%. Units sold per order line do not rise with the discount. Order lines above 20% are 14% of all lines but lose $135K, while the rest earn $422K. **Limitation:** this is observational sample data, so it shows association, not cause, and part of the margin drop at deep discounts is arithmetic.
 
-- Project repository: https://github.com/GX17-SA/data-science-project
+- Project repository: [data-science-project](https://github.com/GX17-SA/data-science-project)
 - Tools: Python, pandas, SciPy, Plotly, Dash
 - **Status:** Completed
