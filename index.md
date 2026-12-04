@@ -15,6 +15,8 @@ Master’s student in Data Science, focusing on marketing analytics. I like turn
 - Python: pandas, NumPy, SciPy
 - Visualization: Plotly, interactive dashboards with Dash
 - Jupyter notebooks, Git and GitHub
+- Data cleaning and exploratory data analysis
+- GitHub and project documentation
 
 ## Project showcase
 
