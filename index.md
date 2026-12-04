@@ -24,7 +24,7 @@ Master’s student in Data Science, focusing on marketing analytics. I like turn
 
 Profit margin by discount band
 
-![Profit margin by discount band](https://app.notion.comimages/02_bar_profit_margin_by_band.png)
+![Profit margin by discount band](images/02_bar_profit_margin_by_band.png)
 
 Profit margin by discount band
 
